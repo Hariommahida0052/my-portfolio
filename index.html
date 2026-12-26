@@ -1,0 +1,768 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mahida Hariom — Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Mahida Hariom, Full Stack Developer based in Nadiad, Gujarat, India. Featuring Stayzium and AarogyaCare."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23790B13'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='34' fill='%23FFF0DC'%3EH%3C/text%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <!-- Quiet Minimal Top Bar -->
+    <header class="topbar" id="topbar">
+      <a href="#hero" class="topbar-brand" aria-label="Hariom home">
+        <span class="brand-circle font-display" aria-hidden="true">H</span>
+        <span class="brand-name label-caps">HARIOM</span>
+      </a>
+      <nav class="topbar-nav" aria-label="Primary navigation">
+        <a href="#projects" class="label-caps">Projects</a>
+        <a href="#about" class="label-caps">About</a>
+        <a href="#journey" class="label-caps">Journey</a>
+        <a href="#contact" class="label-caps">Contact</a>
+      </nav>
+      <a href="#contact" class="pill-btn pill-btn--outline topbar-cta">
+        <span>Let's talk</span>
+        <span class="pill-arrow" aria-hidden="true">
+          <svg viewBox="0 0 16 16" fill="none">
+            <path d="M3 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+      </a>
+    </header>
+
+    <main>
+      <!-- ==================== HERO (1440×900) ==================== -->
+      <section class="hero" id="hero" aria-label="Introduction">
+        <!-- Organic brush paint strokes (only #C48B86 and #C9A27A) -->
+        <svg class="brush brush-hero-sand" viewBox="0 0 420 120" fill="none" aria-hidden="true">
+          <path
+            d="M18 68C76 34 156 26 238 42C302 55 352 44 402 28C392 54 374 78 332 90C266 108 188 94 114 98C66 100 32 92 18 68Z"
+            fill="#C9A27A"
+            opacity="0.48"
+          />
+          <path
+            d="M36 52C118 28 214 36 296 58C336 69 366 64 388 54"
+            stroke="#C9A27A"
+            stroke-width="14"
+            stroke-linecap="round"
+            opacity="0.3"
+          />
+        </svg>
+
+        <svg class="brush brush-hero-rose" viewBox="0 0 360 110" fill="none" aria-hidden="true">
+          <path
+            d="M14 54C74 76 154 88 238 68C284 57 320 44 348 26C338 56 312 80 264 90C196 104 112 96 42 78C26 74 16 64 14 54Z"
+            fill="#C48B86"
+            opacity="0.44"
+          />
+        </svg>
+
+        <div class="hero-stage">
+          <!-- Giant burgundy PORTFOLIO word fully readable across top -->
+          <div class="hero-word-wrap" aria-hidden="true">
+            <span class="hero-word font-display">PORTFOLIO</span>
+          </div>
+
+          <!-- Three-column editorial stage directly below PORTFOLIO -->
+          <div class="hero-grid">
+            <!-- LEFT: small role label + big name + one See projects button -->
+            <div class="hero-left">
+              <p class="label-caps hero-role">FULL STACK DEVELOPER </p>
+              <h1 class="hero-name font-display">HARIOM<span style="color: hsl(0, 100%, 49%);">.</span></h1>
+              <a href="#projects" class="pill-btn pill-btn--burgundy hero-cta">
+                <span>See projects</span>
+                <span class="pill-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none">
+                    <path d="M3 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+
+            <!-- CENTER: tilted white print taped to the page, whole head inside frame -->
+            <div class="hero-center">
+              <figure class="photo-print hero-print">
+                <span class="tape tape-top-left" aria-hidden="true"></span>
+                <span class="tape tape-top-right" aria-hidden="true"></span>
+                <div class="photo-print-window hero-print-window">
+                  <img
+                    src="./images/me-sketch.webp"
+                    alt=""
+                    aria-hidden="true"
+                    class="photo-print-img photo-print-img--sketch"
+                    width="900"
+                    height="888"
+                    fetchpriority="high"
+                  />
+                  <img
+                    src="./images/me-cutout.webp"
+                    alt="Portrait illustration of Mahida Hariom"
+                    class="photo-print-img photo-print-img--live"
+                    width="900"
+                    height="888"
+                    fetchpriority="high"
+                  />
+                </div>
+              </figure>
+            </div>
+
+            <!-- RIGHT: three numbers with round outline icons -->
+            <aside class="hero-right" aria-label="Highlights">
+              <div class="stat-item">
+                <span class="stat-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <rect x="4" y="5" width="7" height="6" rx="1.2" stroke="currentColor" stroke-width="1.5" />
+                    <rect x="13" y="5" width="7" height="6" rx="1.2" stroke="currentColor" stroke-width="1.5" />
+                    <rect x="4" y="13" width="16" height="6" rx="1.2" stroke="currentColor" stroke-width="1.5" />
+                  </svg>
+                </span>
+                <div class="stat-copy">
+                  <span class="stat-num font-display" data-count="2" data-decimals="0">2</span>
+                  <span class="label-caps stat-label">Full-stack projects built</span>
+                </div>
+              </div>
+
+              <div class="stat-item">
+                <span class="stat-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <rect x="4" y="8" width="16" height="11" rx="2" stroke="currentColor" stroke-width="1.5" />
+                    <path d="M9 8V6.5C9 5.67 9.67 5 10.5 5H13.5C14.33 5 15 5.67 15 6.5V8" stroke="currentColor" stroke-width="1.5" />
+                    <path d="M4 12.5H20" stroke="currentColor" stroke-width="1.5" />
+                  </svg>
+                </span>
+                <div class="stat-copy">
+                  <span class="stat-num font-display" data-count="1" data-decimals="0">1</span>
+                  <span class="label-caps stat-label">Developer internship</span>
+                </div>
+              </div>
+
+              <div class="stat-item">
+                <span class="stat-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M3 9.5L12 5L21 9.5L12 14L3 9.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                    <path d="M6.5 11.4V15.8C6.5 17.2 9 18.5 12 18.5C15 18.5 17.5 17.2 17.5 15.8V11.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                    <path d="M21 9.5V14.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <div class="stat-copy">
+                  <span class="stat-num font-display" data-count="7.36" data-decimals="2">7.36</span>
+                  <span class="label-caps stat-label">CGPA</span>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== PROJECTS (Solid Burgundy Block) ==================== -->
+      <section class="projects-band" id="projects" aria-labelledby="projects-heading">
+        <div class="projects-bg-paint" id="projectsBgPaint" aria-hidden="true"></div>
+        <div class="container projects-inner">
+          <div class="section-head section-head--cream">
+            <div>
+              <p class="label-caps section-kicker">SELECTED WORK</p>
+              <h2 class="section-title font-display" id="projects-heading">WORK THAT RUNS ON ITS OWN.</h2>
+            </div>
+            <p class="section-note">Two full-stack systems built from schema to UI.</p>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project 1: Stayzium -->
+            <article class="project-card">
+              <div class="mockup-frame" aria-label="Drawn line-art mockup of Stayzium web app">
+                <svg class="mockup-svg" viewBox="0 0 520 250" fill="none" role="img" aria-label="Stayzium interface wireframe">
+                  <!-- Outer browser window -->
+                  <rect x="14" y="14" width="492" height="222" rx="10" stroke="#790B13" stroke-width="1.75" />
+                  <line x1="14" y1="42" x2="506" y2="42" stroke="#790B13" stroke-width="1.5" />
+                  <circle cx="32" cy="28" r="3.5" stroke="#790B13" stroke-width="1.4" />
+                  <circle cx="46" cy="28" r="3.5" stroke="#790B13" stroke-width="1.4" />
+                  <circle cx="60" cy="28" r="3.5" stroke="#790B13" stroke-width="1.4" />
+                  <rect x="120" y="21" width="220" height="14" rx="7" stroke="#790B13" stroke-width="1.2" opacity="0.7" />
+                  <text x="134" y="31.5" fill="#790B13" font-family="Instrument Sans, sans-serif" font-size="8.5" letter-spacing="0.06em" font-weight="600">STAYZIUM.VERCEL.APP</text>
+
+                  <!-- Date-range search bar -->
+                  <rect x="32" y="56" width="318" height="34" rx="17" stroke="#790B13" stroke-width="1.5" />
+                  <line x1="138" y1="64" x2="138" y2="82" stroke="#790B13" stroke-width="1.2" opacity="0.55" />
+                  <line x1="234" y1="64" x2="234" y2="82" stroke="#790B13" stroke-width="1.2" opacity="0.55" />
+                  <text x="48" y="76" fill="#790B13" font-family="Instrument Sans, sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.08em">IN: 14 MAY</text>
+                  <text x="150" y="76" fill="#790B13" font-family="Instrument Sans, sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.08em">OUT: 18 MAY</text>
+                  <rect x="292" y="61" width="52" height="24" rx="12" stroke="#790B13" stroke-width="1.5" fill="#790B13" fill-opacity="0.1" />
+                  <text x="303" y="76" fill="#790B13" font-family="Instrument Sans, sans-serif" font-size="8" font-weight="700" letter-spacing="0.08em">FIND</text>
+
+                  <!-- Two room listing cards -->
+                  <rect x="32" y="104" width="152" height="114" rx="8" stroke="#790B13" stroke-width="1.5" />
+                  <!-- Minimal hotel arch sketch inside room 1 -->
+                  <rect x="42" y="114" width="132" height="58" rx="4" stroke="#790B13" stroke-width="1.2" />
+                  <path d="M52 162H164" stroke="#790B13" stroke-width="1.2" />
+                  <rect x="64" y="138" width="46" height="24" stroke="#790B13" stroke-width="1.2" />
+                  <path d="M64 138C64 128 110 128 110 138" stroke="#790B13" stroke-width="1.2" />
+                  <line x1="126" y1="126" x2="126" y2="162" stroke="#790B13" stroke-width="1.2" />
+                  <circle cx="144" cy="134" r="6" stroke="#790B13" stroke-width="1.2" />
+                  <line x1="42" y1="184" x2="118" y2="184" stroke="#790B13" stroke-width="2" stroke-linecap="round" />
+                  <line x1="42" y1="196" x2="90" y2="196" stroke="#790B13" stroke-width="1.3" stroke-linecap="round" opacity="0.65" />
+                  <rect x="130" y="191" width="44" height="16" rx="8" stroke="#790B13" stroke-width="1.2" />
+                  <text x="139" y="202" fill="#790B13" font-family="Instrument Sans, sans-serif" font-size="7.2" font-weight="700" letter-spacing="0.06em">BOOK</text>
+
+                  <rect x="198" y="104" width="152" height="114" rx="8" stroke="#790B13" stroke-width="1.5" />
+                  <!-- Calendar conflict grid inside room 2 -->
+                  <rect x="208" y="114" width="132" height="58" rx="4" stroke="#790B13" stroke-width="1.2" />
+                  <line x1="208" y1="133" x2="340" y2="133" stroke="#790B13" stroke-width="1" opacity="0.55" />
+                  <line x1="208" y1="152" x2="340" y2="152" stroke="#790B13" stroke-width="1" opacity="0.55" />
+                  <line x1="241" y1="114" x2="241" y2="172" stroke="#790B13" stroke-width="1" opacity="0.55" />
+                  <line x1="274" y1="114" x2="274" y2="172" stroke="#790B13" stroke-width="1" opacity="0.55" />
+                  <line x1="307" y1="114" x2="307" y2="172" stroke="#790B13" stroke-width="1" opacity="0.55" />
+                  <!-- Conflict cell cross-out -->
+                  <path d="M245 137L270 148M270 137L245 148" stroke="#790B13" stroke-width="1.5" stroke-linecap="round" />
+                  <path d="M278 137L303 148M303 137L278 148" stroke="#790B13" stroke-width="1.5" stroke-linecap="round" />
+                  <line x1="208" y1="184" x2="294" y2="184" stroke="#790B13" stroke-width="2" stroke-linecap="round" />
+                  <text x="208" y="201" fill="#790B13" font-family="Instrument Sans, sans-serif" font-size="7.5" font-weight="700" letter-spacing="0.06em">NO DOUBLE-BOOK</text>
+
+                  <!-- Right owner/admin panel -->
+                  <rect x="366" y="56" width="122" height="162" rx="8" stroke="#790B13" stroke-width="1.5" />
+                  <text x="380" y="74" fill="#790B13" font-family="Instrument Sans, sans-serif" font-size="8" font-weight="700" letter-spacing="0.1em">OWNER ADMIN</text>
+                  <line x1="378" y1="82" x2="476" y2="82" stroke="#790B13" stroke-width="1" opacity="0.5" />
+                  <!-- Mini bar chart -->
+                  <rect x="382" y="128" width="12" height="32" rx="2" stroke="#790B13" stroke-width="1.3" />
+                  <rect x="401" y="108" width="12" height="52" rx="2" stroke="#790B13" stroke-width="1.3" fill="#790B13" fill-opacity="0.12" />
+                  <rect x="420" y="120" width="12" height="40" rx="2" stroke="#790B13" stroke-width="1.3" />
+                  <rect x="439" y="98" width="12" height="62" rx="2" stroke="#790B13" stroke-width="1.3" fill="#790B13" fill-opacity="0.18" />
+                  <rect x="458" y="114" width="12" height="46" rx="2" stroke="#790B13" stroke-width="1.3" />
+                  <line x1="378" y1="162" x2="476" y2="162" stroke="#790B13" stroke-width="1.2" />
+                  <!-- JWT & Role pill -->
+                  <rect x="380" y="175" width="94" height="16" rx="8" stroke="#790B13" stroke-width="1.2" />
+                  <circle cx="390" cy="183" r="2.5" fill="#790B13" />
+                  <text x="398" y="186" fill="#790B13" font-family="Instrument Sans, sans-serif" font-size="7" font-weight="700" letter-spacing="0.08em">JWT GUARDED</text>
+                  <line x1="380" y1="202" x2="454" y2="202" stroke="#790B13" stroke-width="1.2" stroke-linecap="round" opacity="0.6" />
+                </svg>
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="label-caps">HOTEL BOOKING PLATFORM · WEB</span>
+                  <span class="label-caps project-year">2026</span>
+                </div>
+                <h3 class="project-title font-display">STAYZIUM</h3>
+                <p class="project-desc">
+                  Date-range room search, booking conflict prevention, and owner and admin dashboards.
+                </p>
+                <ul class="tag-list" aria-label="Stayzium tech stack">
+                  <li>React</li>
+                  <li>Node.js</li>
+                  <li>Express</li>
+                  <li>MongoDB Atlas</li>
+                  <li>Tailwind</li>
+                  <li>JWT</li>
+                </ul>
+                <div class="project-foot">
+                  <a
+                    href="https://stayzium.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="pill-btn pill-btn--burgundy"
+                  >
+                    <span>Live site</span>
+                    <span class="pill-arrow" aria-hidden="true">
+                      <svg viewBox="0 0 16 16" fill="none">
+                        <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2: AarogyaCare -->
+            <article class="project-card">
+              <div class="mockup-frame" aria-label="Drawn line-art mockup of AarogyaCare Android and web app">
+                <svg class="mockup-svg" viewBox="0 0 520 250" fill="none" role="img" aria-label="AarogyaCare mobile and web wireframe">
+                  <!-- Android phone frame on left -->
+                  <rect x="34" y="16" width="128" height="218" rx="18" stroke="#790B13" stroke-width="1.75" />
+                  <line x1="78" y1="27" x2="118" y2="27" stroke="#790B13" stroke-width="1.5" stroke-linecap="round" />
+                  <!-- Live Queue header -->
+                  <circle cx="54" cy="52" r="4" fill="#790B13" />
+                  <circle cx="54" cy="52" r="7.5" stroke="#790B13" stroke-width="1.1" opacity="0.5" />
+                  <text x="67" y="55" fill="#790B13" font-family="Instrument Sans, sans-serif" font-size="8" font-weight="700" letter-spacing="0.09em">LIVE OPD</text>
+                  <!-- Active Token card -->
+                  <rect x="46" y="68" width="104" height="62" rx="8" stroke="#790B13" stroke-width="1.5" fill="#790B13" fill-opacity="0.06" />
+                  <text x="58" y="84" fill="#790B13" font-family="Instrument Sans, sans-serif" font-size="7.2" font-weight="600" letter-spacing="0.08em">NOW SERVING</text>
+                  <text x="58" y="114" fill="#790B13" font-family="Bebas Neue, sans-serif" font-size="30" letter-spacing="0.04em">A-14</text>
+                  <!-- Queue rows -->
+                  <rect x="46" y="140" width="104" height="22" rx="5" stroke="#790B13" stroke-width="1.2" />
+                  <line x1="56" y1="151" x2="94" y2="151" stroke="#790B13" stroke-width="1.6" stroke-linecap="round" />
+                  <text x="116" y="154" fill="#790B13" font-family="Instrument Sans, sans-serif" font-size="7.5" font-weight="700">A-15</text>
+
+                  <rect x="46" y="168" width="104" height="22" rx="5" stroke="#790B13" stroke-width="1.2" opacity="0.78" />
+                  <line x1="56" y1="179" x2="90" y2="179" stroke="#790B13" stroke-width="1.6" stroke-linecap="round" />
+                  <text x="116" y="182" fill="#790B13" font-family="Instrument Sans, sans-serif" font-size="7.5" font-weight="700">A-16</text>
+
+                  <rect x="46" y="196" width="104" height="22" rx="5" stroke="#790B13" stroke-width="1.2" opacity="0.56" />
+                  <line x1="56" y1="207" x2="86" y2="207" stroke="#790B13" stroke-width="1.6" stroke-linecap="round" />
+                  <text x="116" y="210" fill="#790B13" font-family="Instrument Sans, sans-serif" font-size="7.5" font-weight="700">A-17</text>
+
+                  <!-- Socket.IO dashed sync curve between phone and web -->
+                  <path d="M164 114C182 114 184 96 202 96" stroke="#790B13" stroke-width="1.4" stroke-dasharray="4 3" />
+                  <circle cx="164" cy="114" r="3" fill="#790B13" />
+                  <circle cx="202" cy="96" r="3" fill="#790B13" />
+                  <text x="166" y="84" fill="#790B13" font-family="Instrument Sans, sans-serif" font-size="6.8" font-weight="700" letter-spacing="0.06em">WS</text>
+
+                  <!-- Web dashboard / prescription frame on right -->
+                  <rect x="204" y="28" width="290" height="196" rx="10" stroke="#790B13" stroke-width="1.75" />
+                  <line x1="204" y1="56" x2="494" y2="56" stroke="#790B13" stroke-width="1.4" />
+                  <text x="220" y="45" fill="#790B13" font-family="Instrument Sans, sans-serif" font-size="8.2" font-weight="700" letter-spacing="0.1em">DIGITAL PRESCRIPTION</text>
+
+                  <!-- Role pills -->
+                  <rect x="372" y="35" width="34" height="14" rx="7" stroke="#790B13" stroke-width="1.2" fill="#790B13" fill-opacity="0.12" />
+                  <text x="380" y="45" fill="#790B13" font-family="Instrument Sans, sans-serif" font-size="6.5" font-weight="700">DOC</text>
+                  <rect x="411" y="35" width="34" height="14" rx="7" stroke="#790B13" stroke-width="1.2" />
+                  <text x="418" y="45" fill="#790B13" font-family="Instrument Sans, sans-serif" font-size="6.5" font-weight="700">PAT</text>
+                  <rect x="450" y="35" width="32" height="14" rx="7" stroke="#790B13" stroke-width="1.2" />
+                  <text x="456" y="45" fill="#790B13" font-family="Instrument Sans, sans-serif" font-size="6.5" font-weight="700">ADM</text>
+
+                  <!-- Rx symbol & lines -->
+                  <text x="222" y="96" fill="#790B13" font-family="Bebas Neue, sans-serif" font-size="32">RX</text>
+                  <line x1="262" y1="80" x2="380" y2="80" stroke="#790B13" stroke-width="1.8" stroke-linecap="round" />
+                  <line x1="262" y1="94" x2="348" y2="94" stroke="#790B13" stroke-width="1.3" stroke-linecap="round" opacity="0.65" />
+
+                  <line x1="222" y1="118" x2="382" y2="118" stroke="#790B13" stroke-width="1.2" stroke-dasharray="2 3" opacity="0.55" />
+                  <rect x="222" y="132" width="10" height="10" rx="2" stroke="#790B13" stroke-width="1.3" />
+                  <line x1="242" y1="137" x2="366" y2="137" stroke="#790B13" stroke-width="1.5" stroke-linecap="round" />
+                  <rect x="222" y="152" width="10" height="10" rx="2" stroke="#790B13" stroke-width="1.3" />
+                  <line x1="242" y1="157" x2="346" y2="157" stroke="#790B13" stroke-width="1.5" stroke-linecap="round" />
+                  <rect x="222" y="172" width="10" height="10" rx="2" stroke="#790B13" stroke-width="1.3" />
+                  <line x1="242" y1="177" x2="322" y2="177" stroke="#790B13" stroke-width="1.5" stroke-linecap="round" />
+
+                  <!-- PDF report card on right side -->
+                  <path d="M406 80H456L474 98V194C474 198.4 470.4 202 466 202H406C401.6 202 398 198.4 398 194V88C398 83.6 401.6 80 406 80Z" stroke="#790B13" stroke-width="1.5" fill="#790B13" fill-opacity="0.05" />
+                  <path d="M456 80V98H474" stroke="#790B13" stroke-width="1.4" />
+                  <text x="415" y="128" fill="#790B13" font-family="Bebas Neue, sans-serif" font-size="22" letter-spacing="0.06em">PDF</text>
+                  <line x1="412" y1="142" x2="460" y2="142" stroke="#790B13" stroke-width="1.2" stroke-linecap="round" opacity="0.7" />
+                  <line x1="412" y1="154" x2="452" y2="154" stroke="#790B13" stroke-width="1.2" stroke-linecap="round" opacity="0.7" />
+                  <line x1="412" y1="166" x2="444" y2="166" stroke="#790B13" stroke-width="1.2" stroke-linecap="round" opacity="0.7" />
+                  <path d="M436 178V190M436 190L430 184M436 190L442 184" stroke="#790B13" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+
+                  <!-- Cross / medical mark bottom left -->
+                  <path d="M227 196V208M221 202H233" stroke="#790B13" stroke-width="2" stroke-linecap="round" />
+                  <line x1="244" y1="202" x2="310" y2="202" stroke="#790B13" stroke-width="1.2" stroke-linecap="round" opacity="0.5" />
+                </svg>
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="label-caps">SMART OPD &amp; HEALTHCARE · ANDROID + WEB</span>
+                </div>
+                <h3 class="project-title font-display">AAROGYACARE</h3>
+                <p class="project-desc">
+                  Live OPD queue with Socket.IO, digital prescriptions, PDF reports and role-based access.
+                </p>
+                <ul class="tag-list" aria-label="AarogyaCare tech stack">
+                  <li>Kotlin</li>
+                  <li>Jetpack Compose</li>
+                  <li>React</li>
+                  <li>TypeScript</li>
+                  <li>Node.js</li>
+                  <li>Express</li>
+                  <li>MongoDB Atlas</li>
+                </ul>
+                <div class="project-foot">
+                  <span class="project-status label-caps">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    SOCKET.IO · RBAC · PDF REPORTS
+                  </span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== FROM SKETCH. TO LIVE. SLIDER ==================== -->
+      <section class="compare-band" id="sketch-live" aria-labelledby="compare-heading">
+        <div class="container compare-layout">
+          <div class="compare-copy">
+            <p class="label-caps section-kicker">PROCESS</p>
+            <h2 class="compare-title font-display" id="compare-heading">
+              FROM SKETCH.<br />TO LIVE.
+            </h2>
+            <p class="compare-desc">
+              Every build starts rough on paper and ships clean in code. Drag the handle to compare the pencil draft with the final cut-out.
+            </p>
+            <p class="label-caps compare-hint">
+              <span>DRAG OR USE ARROW KEYS</span>
+            </p>
+          </div>
+
+          <div class="compare-stage">
+            <svg class="brush brush-compare-sand" viewBox="0 0 380 96" fill="none" aria-hidden="true">
+              <path
+                d="M14 58C88 22 212 18 366 42C350 72 288 86 196 82C112 78 44 80 14 58Z"
+                fill="#C9A27A"
+                opacity="0.45"
+              />
+            </svg>
+            <svg class="brush brush-compare-rose" viewBox="0 0 320 88" fill="none" aria-hidden="true">
+              <path
+                d="M16 42C96 18 224 22 308 54C286 78 206 84 126 76C68 70 28 60 16 42Z"
+                fill="#C48B86"
+                opacity="0.42"
+              />
+            </svg>
+
+            <div class="photo-print compare-print">
+              <span class="tape tape-top-center" aria-hidden="true"></span>
+              <div class="compare-viewport" id="compareViewport" style="--split: 50%">
+                <!-- Bottom: full color live cut-out -->
+                <img
+                  src="./images/me-cutout.webp"
+                  alt="Final color cut-out portrait of Mahida Hariom"
+                  class="compare-img compare-img--live"
+                  draggable="false"
+                  width="900"
+                  height="888"
+                />
+                <!-- Top: pixel-aligned pencil sketch clipped by slider -->
+                <img
+                  src="./images/me-sketch.webp"
+                  alt="Pencil sketch version of Mahida Hariom portrait"
+                  class="compare-img compare-img--sketch"
+                  draggable="false"
+                  width="900"
+                  height="888"
+                />
+
+                <span class="compare-tag compare-tag--left label-caps">SKETCH</span>
+                <span class="compare-tag compare-tag--right label-caps">LIVE</span>
+
+                <!-- Vertical divider + round knob -->
+                <div class="compare-divider" aria-hidden="true">
+                  <span class="compare-knob">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <path d="M9 8L5 12L9 16M15 8L19 12L15 16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                </div>
+
+                <!-- Accessible range input overlaid across the viewport -->
+                <input
+                  type="range"
+                  min="0"
+                  max="100"
+                  value="50"
+                  class="compare-range"
+                  id="compareRange"
+                  aria-label="Compare pencil sketch and final color portrait"
+                />
+              </div>
+              <div class="photo-print-caption compare-caption label-caps">
+                <span>PENCIL DRAFT</span>
+                <span>FINAL CUT-OUT</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ABOUT & SKILLS ==================== -->
+      <section class="about-band" id="about" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-copy">
+              <p class="label-caps section-kicker">ABOUT</p>
+              <h2 class="section-title font-display" id="about-heading">
+                BACKEND FIRST,<br />FULL STACK READY.
+              </h2>
+              <p class="about-text">
+                Final-year Computer Engineering student. Strongest in backend development with Node.js, Express and MongoDB, with working knowledge across the full stack.
+              </p>
+              <div class="about-meta-row">
+                <span class="label-caps">MAHIDA HARIOM</span>
+                <span class="meta-sep" aria-hidden="true"></span>
+                <span class="label-caps">NADIAD, GUJARAT, INDIA</span>
+              </div>
+            </div>
+
+            <div class="skills-panel">
+              <p class="label-caps section-kicker">SKILLS</p>
+
+              <div class="skill-group">
+                <span class="label-caps skill-cat">FRONTEND</span>
+                <ul class="skill-pills">
+                  <li>React</li>
+                  <li>JavaScript</li>
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>Tailwind</li>
+                </ul>
+              </div>
+
+              <div class="skill-group">
+                <span class="label-caps skill-cat">MOBILE</span>
+                <ul class="skill-pills">
+                  <li>Kotlin</li>
+                  <li>Jetpack Compose</li>
+                </ul>
+              </div>
+
+              <div class="skill-group">
+                <span class="label-caps skill-cat">BACKEND &amp; AUTH</span>
+                <ul class="skill-pills">
+                  <li>Node.js</li>
+                  <li>Express</li>
+                  <li>REST APIs</li>
+                  <li>JWT</li>
+                  <li>Socket.IO</li>
+                </ul>
+              </div>
+
+              <div class="skill-group">
+                <span class="label-caps skill-cat">DATABASE &amp; TOOLS</span>
+                <ul class="skill-pills">
+                  <li>MongoDB</li>
+                  <li>Mongoose</li>
+                  <li>Git</li>
+                  <li>GitHub</li>
+                  <li>Postman</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== JOURNEY (Ruled Notebook Page) ==================== -->
+      <section class="journey-band" id="journey" aria-labelledby="journey-heading">
+        <div class="container">
+          <div class="section-head section-head--center">
+            <p class="label-caps section-kicker">TIMELINE</p>
+            <h2 class="section-title font-display" id="journey-heading">JOURNEY</h2>
+          </div>
+
+          <div class="notebook-wrap">
+            <svg class="brush brush-notebook-rose" viewBox="0 0 280 80" fill="none" aria-hidden="true">
+              <path
+                d="M12 44C76 16 178 14 268 38C252 62 184 72 104 66C52 62 22 58 12 44Z"
+                fill="#C48B86"
+                opacity="0.38"
+              />
+            </svg>
+
+            <div class="notebook-page">
+              <span class="tape tape-notebook" aria-hidden="true"></span>
+              <div class="notebook-holes" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="notebook-header">
+                <span class="label-caps">NOTES · EXPERIENCE &amp; EDUCATION</span>
+                <span class="label-caps">2026 — 2027</span>
+              </div>
+
+              <ol class="notebook-list">
+                <li class="notebook-item">
+                  <div class="notebook-date label-caps">MAY TO JUN 2026</div>
+                  <div class="notebook-entry">
+                    <h3 class="notebook-role font-display">FULL STACK DEVELOPER INTERN</h3>
+                    <p class="notebook-org">Vihil InfoTech Pvt. Ltd.</p>
+                    <p class="notebook-detail">Worked on Stayzium — hotel booking platform.</p>
+                  </div>
+                </li>
+
+                <li class="notebook-item">
+                  <div class="notebook-date label-caps">2027 BATCH</div>
+                  <div class="notebook-entry">
+                    <h3 class="notebook-role font-display">B.TECH COMPUTER ENGINEERING</h3>
+                    <p class="notebook-org">MBIT, CVM University</p>
+                    <p class="notebook-detail">CGPA 7.36</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== CONTACT ==================== -->
+      <section class="contact-band" id="contact" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="label-caps section-kicker">GET IN TOUCH</p>
+              <h2 class="section-title font-display" id="contact-heading">CONTACT</h2>
+            </div>
+            <p class="section-note">Open to full-stack internships, backend roles, and project collaborations.</p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-rows">
+              <a
+                class="contact-row"
+                data-contact="email"
+                href="mailto:hariomhmahida.svma@gmail.com"
+                aria-label="Send email to hariomhmahida.svma@gmail.com"
+              >
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <rect x="3.5" y="5.5" width="17" height="13" rx="2.2" stroke="currentColor" stroke-width="1.6" />
+                    <path d="M4.5 7L12 12.8L19.5 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <div class="contact-copy">
+                  <span class="label-caps contact-key">EMAIL</span>
+                  <span class="contact-val" id="contactEmail">hariomhmahida.svma@gmail.com</span>
+                </div>
+                <span class="pill-arrow contact-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none">
+                    <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </a>
+
+              <a
+                class="contact-row"
+                data-contact="linkedin"
+                href="https://www.linkedin.com/in/hariom-mahida-7ba67a382"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open LinkedIn profile"
+              >
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.05 8.22C14.23 8.22 13.26 9.22 12.78 9.98V8.5H9.41C9.46 9.48 9.41 19.5 9.41 19.5H12.78V13.36C12.78 13.02 12.81 12.69 12.91 12.45C13.18 11.78 13.79 11.09 14.83 11.09C16.19 11.09 17.07 12.13 17.07 13.65V19.5H20.44V13.02Z" />
+                  </svg>
+                </span>
+                <div class="contact-copy">
+                  <span class="label-caps contact-key">LINKEDIN</span>
+                  <span class="contact-val" id="contactLinkedin">linkedin.com/in/hariom-mahida-7ba67a382</span>
+                </div>
+                <span class="pill-arrow contact-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none">
+                    <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </a>
+
+              <a
+                class="contact-row"
+                data-contact="github"
+                href="https://github.com/Hariommahida0052"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open GitHub profile"
+              >
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017C2 16.442 4.865 20.197 8.839 21.522C9.339 21.614 9.521 21.305 9.521 21.04C9.521 20.802 9.512 20.171 9.508 19.335C6.726 19.941 6.139 17.991 6.139 17.991C5.685 16.835 5.029 16.527 5.029 16.527C4.121 15.906 5.098 15.918 5.098 15.918C6.101 15.989 6.629 16.95 6.629 16.95C7.521 18.481 8.97 18.039 9.541 17.783C9.632 17.136 9.889 16.695 10.175 16.445C7.954 16.192 5.62 15.332 5.62 11.494C5.62 10.401 6.01 9.507 6.649 8.807C6.546 8.554 6.203 7.535 6.747 6.156C6.747 6.156 7.586 5.887 9.497 7.184C10.295 6.962 11.15 6.851 12 6.847C12.85 6.851 13.705 6.962 14.505 7.184C16.414 5.887 17.252 6.156 17.252 6.156C17.798 7.535 17.454 8.554 17.352 8.807C17.992 9.507 18.379 10.401 18.379 11.494C18.379 15.342 16.041 16.189 13.813 16.437C14.172 16.747 14.491 17.359 14.491 18.296C14.491 19.638 14.479 20.72 14.479 21.04C14.479 21.307 14.659 21.619 15.167 21.521C19.138 20.193 22 16.44 22 12.017C22 6.484 17.523 2 12 2Z" />
+                  </svg>
+                </span>
+                <div class="contact-copy">
+                  <span class="label-caps contact-key">GITHUB</span>
+                  <span class="contact-val" id="contactGithub">github.com/Hariommahida0052</span>
+                </div>
+                <span class="pill-arrow contact-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none">
+                    <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </a>
+
+              <p class="contact-toast label-caps" id="contactToast" role="status" aria-live="polite"></p>
+            </div>
+
+            <!-- Small "Built live." card that replays the page -->
+            <aside class="built-card">
+              <span class="tape tape-card" aria-hidden="true"></span>
+              <p class="label-caps built-kicker">INTERACTIVE EDITION</p>
+              <h3 class="built-title font-display">BUILT LIVE.</h3>
+              <p class="built-copy">Plain HTML, CSS, JS, GSAP ScrollTrigger &amp; Lenis smooth scroll.</p>
+              <button type="button" class="pill-btn pill-btn--cream" id="replayBtn">
+                <span>Replay page</span>
+                <span class="pill-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none">
+                    <path d="M12.5 8A4.5 4.5 0 1 1 10.9 4.55M11.3 2.5V5.1H8.7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </button>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="footer">
+      <div class="container footer-inner">
+        <span class="label-caps">MAHIDA HARIOM</span>
+        <span class="label-caps footer-loc">NADIAD, GUJARAT, INDIA</span>
+        <div class="footer-top-wrap">
+          <a href="#hero" class="pill-btn pill-btn--outline back-to-top-btn" id="backToTopBtn">
+            <span>Back to top</span>
+            <span class="pill-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none">
+                <path d="M8 12.5V3.5M8 3.5L4 7.5M8 3.5L12 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Live Brush Painting Layer (zero trail canvas — only brushes & real content) -->
+    <div class="brush-stage" id="brushStage" aria-hidden="true"></div>
+
+    <!-- Floating Paint Launcher (Idle state) & Active Control Bar -->
+    <div class="paint-hud-wrap" id="paintHudWrap">
+      <!-- Shown ONLY on initial load (no autoplay) -->
+      <button type="button" class="pill-btn pill-btn--burgundy paint-launch-btn" id="paintLaunchBtn">
+        <span aria-hidden="true">🖌</span>
+        <span>Paint my portfolio</span>
+        <span class="pill-arrow" aria-hidden="true">
+          <svg viewBox="0 0 16 16" fill="none">
+            <path d="M5.5 3.5L11 8L5.5 12.5V3.5Z" fill="currentColor"/>
+          </svg>
+        </span>
+      </button>
+
+      <!-- Shown while painting / paused / done -->
+      <div class="paint-hud is-hidden" id="paintHud" role="region" aria-label="Painting controls">
+        <div class="paint-hud-rack" id="paintHudRack" aria-hidden="true">
+          <span class="rack-brush rack-brush--lg" data-rack="0" title="Brush 1"></span>
+          <span class="rack-brush rack-brush--md" data-rack="1" title="Brush 2"></span>
+          <span class="rack-brush rack-brush--md" data-rack="2" title="Brush 3"></span>
+          <span class="rack-brush rack-brush--sm" data-rack="3" title="Brush 4"></span>
+          <span class="rack-brush rack-brush--sm" data-rack="4" title="Brush 5"></span>
+        </div>
+
+        <div class="paint-hud-status">
+          <span class="paint-hud-step" id="paintHudStep">Ready</span>
+          <span class="paint-hud-pct" id="paintHudPct">0%</span>
+        </div>
+
+        <div class="paint-hud-track" aria-hidden="true">
+          <div class="paint-hud-fill" id="paintHudFill"></div>
+        </div>
+
+        <div class="paint-hud-actions">
+          <button type="button" class="paint-hud-btn paint-hud-btn--primary label-caps" id="paintPauseBtn">PAUSE</button>
+          <button type="button" class="paint-hud-btn label-caps" id="paintSkipBtn">SKIP</button>
+          <button type="button" class="paint-hud-speed" id="paintSpeedBtn" aria-label="Change painting speed" title="Toggle speed (1×, 1.5×, 2×)">1×</button>
+          <button type="button" class="paint-hud-replay" id="paintReplayBtn" aria-label="Replay painting from top" title="Replay painting">
+            <svg viewBox="0 0 16 16" fill="none">
+              <path d="M12.6 8A4.6 4.6 0 1 1 11 4.5M11.4 2.4V5.1H8.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
